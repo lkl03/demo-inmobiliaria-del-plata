@@ -1,2 +1,7 @@
-# demo-inmobiliaria-del-plata
-Demo web para Inmobiliaria del Plata — diseñada por eterlab.
+# Inmobiliaria del Plata
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
